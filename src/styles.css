@@ -1,0 +1,70 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: blue;
+  min-height: 100vh;
+}
+
+/* Reset default button and input styles */
+button, input {
+  font-family: inherit;
+}
+
+button:focus, input:focus {
+  outline: 2px solid #3498db;
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .tasklist-container {
+    padding: 15px !important;
+  }
+  
+  .add-task-form {
+    flex-direction: column !important;
+  }
+  
+  .task-stats {
+    flex-direction: column !important;
+    gap: 15px;
+  }
+  
+  .filter-buttons {
+    flex-wrap: wrap !important;
+  }
+}
